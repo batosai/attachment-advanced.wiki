@@ -1,4 +1,4 @@
-# Install bin dépendencies in [alwaysdata](https://www.alwaysdata.com/fr/)
+# Install static bin in [alwaysdata](https://www.alwaysdata.com/fr/)
 
 ## Create .bin repository
 
