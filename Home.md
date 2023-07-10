@@ -1,10 +1,20 @@
-# Install static bin in [alwaysdata](https://www.alwaysdata.com/fr/)
+Installation dépendencies
 
-## Create .bin repository
+## Install ubuntu
+
+```
+sudo apt-get install -y poppler-utils
+sudo apt-get install -y libreoffice libreoffice-core
+sudo apt-get install -y ffmpeg
+```
+
+## Install static bin in [alwaysdata](https://www.alwaysdata.com/fr/)
+
+### Create .bin repository
 
 `mkdir .bin`
 
-## ffmpeg
+### ffmpeg
 
 ```
 wget https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz
@@ -13,7 +23,7 @@ tar -xJf ffmpeg-release-amd64-static.tar.xz --strip-components=1
 chmod u+x ffmpeg 
 ```
 
-## libreoffice
+### libreoffice
 
 ```
 wget https://appimages.libreitalia.org/LibreOffice-fresh.basic-x86_64.AppImage
@@ -23,7 +33,7 @@ chmod a+x LibreOffice*.AppImage
 mv ~/squashfs-root ~/.bin
 ```
 
-## alias
+### alias
 
 ```
 alias ffmpeg='~/.bin/ffmpeg/ffmpeg'
